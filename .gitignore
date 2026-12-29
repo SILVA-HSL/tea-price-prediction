@@ -57,5 +57,4 @@ models/*.joblib
 models/*.pkl
 models/*.h5
 models/*.keras
-reports/
 data/*.csv
