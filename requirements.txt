@@ -5,3 +5,8 @@ openpyxl
 matplotlib
 seaborn
 jupyter
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+joblib
