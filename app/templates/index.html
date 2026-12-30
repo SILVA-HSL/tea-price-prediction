@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tea Price Prediction System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Tea Price Prediction</h1>
+            <p>Predict tea auction average prices and estimate sale proceeds.</p>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <!-- Prediction Form -->
+        <section class="card">
+
+            <h2>Price Prediction</h2>
+
+            <p class="section-description">
+                Enter the expected sale details to predict the average price.
+            </p>
+
+            <form id="predictionForm">
+
+                <div class="form-group">
+                    <label for="saleDate">Expected Sale Date</label>
+                    <input type="date" id="saleDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="estate">Estate</label>
+                    <select id="estate" required>
+                        <option value="">Select Estate</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="teaGrade">Tea Grade</label>
+                    <select id="teaGrade" required>
+                        <option value="">Select Tea Grade</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+    <button type="submit" id="predictButton">
+        Predict Average Price
+    </button>
+
+    <button type="button" id="clearButton" class="clear-button">
+        Clear All
+    </button>
+</div>
+
+            </form>
+
+            <p id="predictionError" class="error-message"></p>
+
+        </section>
+
+
+        <!-- Prediction Result -->
+        <section class="card result-card hidden" id="predictionResult">
+
+            <h2>Prediction Result</h2>
+
+            <div class="price-display">
+                <span class="result-label">Predicted Average Price</span>
+                <h1 id="predictedPrice">LKR 0.00</h1>
+            </div>
+
+            <div class="model-information">
+                <p>
+                    <strong>Model:</strong>
+                    <span id="modelName"></span>
+                </p>
+
+                <p>
+                    <strong>Model Version:</strong>
+                    <span id="modelVersion"></span>
+                </p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Proceeds Calculation -->
+            <h3>Estimated Sale Proceeds</h3>
+
+            <p class="section-description">
+                Enter the expected sold quantity to calculate estimated proceeds.
+            </p>
+
+            <form id="proceedsForm">
+
+                <div class="form-group">
+                    <label for="soldKilos">Expected Sold Kilos</label>
+                    <input
+                        type="number"
+                        id="soldKilos"
+                        min="0.01"
+                        step="0.01"
+                        placeholder="Enter expected kilos"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="secondary-button">
+                    Calculate Estimated Proceeds
+                </button>
+
+            </form>
+
+            <div id="proceedsResult" class="proceeds-result hidden">
+                <span class="result-label">Estimated Sale Proceeds</span>
+                <h2 id="estimatedProceeds">LKR 0.00</h2>
+            </div>
+
+            <p id="proceedsError" class="error-message"></p>
+
+        </section>
+
+
+        <!-- Disclaimer -->
+        <p class="disclaimer">
+            Disclaimer: Predictions are estimates generated using historical
+            sales data. Actual sale prices and proceeds may vary depending on
+            market conditions and other factors.
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>Tea Price Prediction System</p>
+    </footer>
+
+    <script src="{{ url_for('static', path='js/app.js') }}"></script>
+
+</body>
+</html>
