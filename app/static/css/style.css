@@ -1,0 +1,331 @@
+
+/* ==============================
+   Global Styles
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7f5;
+    color: #26332b;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* ==============================
+   Header
+================================= */
+
+.header {
+    background: #176b45;
+    color: #ffffff;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #e0eee5;
+}
+
+
+/* ==============================
+   Main Content
+================================= */
+
+.main-content {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+
+/* ==============================
+   Cards
+================================= */
+
+.card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #e5ebe6;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+    color: #245a3c;
+}
+
+.section-description {
+    color: #758078;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+
+/* ==============================
+   Form Elements
+================================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #d5ded7;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #ffffff;
+    color: #26332b;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #238653;
+    box-shadow: 0 0 0 3px rgba(35, 134, 83, 0.10);
+}
+
+
+/* ==============================
+   Buttons
+================================= */
+
+button {
+    width: 100%;
+    padding: 13px 18px;
+    background: #176b45;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #105637;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+button:disabled {
+    background: #8ca99a;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    background: #327a55;
+}
+
+.secondary-button:hover {
+    background: #246440;
+}
+
+
+/* ==============================
+   Prediction Result
+================================= */
+
+.result-card {
+    border-top: 4px solid #238653;
+}
+
+.price-display {
+    background: #edf7f0;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.result-label {
+    display: block;
+    font-size: 14px;
+    color: #65766a;
+    margin-bottom: 8px;
+}
+
+.price-display h1 {
+    font-size: 32px;
+    color: #176b45;
+    font-weight: 700;
+}
+
+.model-information {
+    font-size: 14px;
+    color: #68756c;
+}
+
+.model-information p {
+    margin: 5px 0;
+}
+
+.model-information strong {
+    color: #344b3b;
+}
+
+
+/* ==============================
+   Proceeds Result
+================================= */
+
+.divider {
+    height: 1px;
+    background: #e6ebe7;
+    margin: 25px 0;
+}
+
+.card h3 {
+    color: #245a3c;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.proceeds-result {
+    margin-top: 22px;
+    padding: 22px;
+    background: #edf7f0;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.proceeds-result h2 {
+    color: #176b45;
+    font-size: 27px;
+    margin-top: 5px;
+}
+
+
+/* ==============================
+   Messages
+================================= */
+
+.error-message {
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* ==============================
+   Disclaimer
+================================= */
+
+.disclaimer {
+    font-size: 12px;
+    color: #7b857e;
+    text-align: center;
+    padding: 5px 15px;
+}
+
+
+/* ==============================
+   Footer
+================================= */
+
+.footer {
+    text-align: center;
+    padding: 18px;
+    color: #849087;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   Responsive Design
+================================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 27px 15px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding-top: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .price-display h1 {
+        font-size: 26px;
+    }
+
+    .proceeds-result h2 {
+        font-size: 23px;
+    }
+}
+
+
+.button-group {
+    display: flex;
+    gap: 12px;
+}
+
+.button-group button {
+    flex: 1;
+}
+
+.clear-button {
+    background: #e9eeea;
+    color: #435348;
+}
+
+.clear-button:hover {
+    background: #dce5de;
+}
+
+@media (max-width: 450px) {
+    .button-group {
+        flex-direction: column;
+    }
+}
